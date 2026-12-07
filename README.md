@@ -66,7 +66,7 @@
 
 Bank of America is a multinational investment bank and financial services holding company providing consumer banking, wealth management, corporate banking, and investment banking services worldwide. The CashPro Developer Studio provides REST APIs for corporate treasury clients to automate account management, payments, balance reporting, and statement access, supporting over 350 payment types and integration with TMS and ERP platforms.
 
-**Areas:** Banking · Corporate Banking · Finance · Payments · Treasury · CashPro · Fortune 100 · Consumer Banking
+**Areas:** Banking · Corporate Banking · Finance · Payments · Treasury · Cash Pro · Fortune 100 · Consumer Banking
 
 ## Bank of America on APIs.io
 
@@ -85,19 +85,13 @@ Everything profiled for Bank of America is published on APIs.io rather than in t
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/bank-of-america/](https://apis.io/graphqls/bank-of-america/bank-of-america-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Bank Of America Agentic Access](https://apis.io/agentic-access/bank-of-america/bank-of-america-agentic-access/)
+- [Bank of America Agentic Access](https://apis.io/agentic-access/bank-of-america/bank-of-america-agentic-access/)
 
-#### JSON Schema (13)
+#### JSON Schema (22)
 
 The data models the API reads and writes.
 
@@ -105,6 +99,15 @@ The data models the API reads and writes.
 - [AccountListResponse](https://apis.io/schemas/bank-of-america/accountlistresponse/)
 - [Balance](https://apis.io/schemas/bank-of-america/balance/)
 - [BalanceResponse](https://apis.io/schemas/bank-of-america/balanceresponse/)
+- [Account](https://apis.io/schemas/bank-of-america/bank-of-america-account/)
+- [AccountListResponse](https://apis.io/schemas/bank-of-america/bank-of-america-account-list-response/)
+- [BalanceResponse](https://apis.io/schemas/bank-of-america/bank-of-america-balance-response/)
+- [PaymentListResponse](https://apis.io/schemas/bank-of-america/bank-of-america-payment-list-response/)
+- [PaymentRequest](https://apis.io/schemas/bank-of-america/bank-of-america-payment-request/)
+- [PaymentResponse](https://apis.io/schemas/bank-of-america/bank-of-america-payment-response/)
+- [Statement](https://apis.io/schemas/bank-of-america/bank-of-america-statement/)
+- [StatementListResponse](https://apis.io/schemas/bank-of-america/bank-of-america-statement-list-response/)
+- [TransactionListResponse](https://apis.io/schemas/bank-of-america/bank-of-america-transaction-list-response/)
 - [Beneficiary](https://apis.io/schemas/bank-of-america/beneficiary/)
 - [ErrorResponse](https://apis.io/schemas/bank-of-america/errorresponse/)
 - [PaymentListResponse](https://apis.io/schemas/bank-of-america/paymentlistresponse/)
@@ -176,43 +179,55 @@ Postman and Open Collection request collections.
 - [Bank of America Accounts Statements API](https://apis.io/collections/bank-of-america/open-bank-of-america-statements-api/)
 - [Bank of America Accounts Transactions API](https://apis.io/collections/bank-of-america/open-bank-of-america-transactions-api/)
 
-#### Governance rules (2)
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Bank of America Accounts Api Phrasing Overlay](https://apis.io/overlays/bank-of-america/bank-of-america-accounts-api-phrasing-overlay/)
+- [Bank of America Balances Api Phrasing Overlay](https://apis.io/overlays/bank-of-america/bank-of-america-balances-api-phrasing-overlay/)
+- [Bank of America Banking Api Phrasing Overlay](https://apis.io/overlays/bank-of-america/bank-of-america-banking-api-phrasing-overlay/)
+- [Bank of America Payments Api Phrasing Overlay](https://apis.io/overlays/bank-of-america/bank-of-america-payments-api-phrasing-overlay/)
+- [Bank of America Statements Api Phrasing Overlay](https://apis.io/overlays/bank-of-america/bank-of-america-statements-api-phrasing-overlay/)
+- [Bank of America Transactions Api Phrasing Overlay](https://apis.io/overlays/bank-of-america/bank-of-america-transactions-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Bank of America — jsonschema rules](https://apis.io/rules/bank-of-america/bank-of-america-jsonschema-spectral-rules/)
+- [Bank of America API Rules](https://apis.io/rules/bank-of-america/bank-of-america-rules/)
 - [Bank of America API Rules](https://apis.io/rules/bank-of-america/bank-of-america-spectral-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bank Of America Authentication](https://apis.io/security/bank-of-america/bank-of-america-authentication/)
-- [Bank Of America Domain Security](https://apis.io/security/bank-of-america/bank-of-america-domain-security/)
+- [Bank of America Authentication](https://apis.io/security/bank-of-america/bank-of-america-authentication/)
+- [Bank of America Domain Security](https://apis.io/security/bank-of-america/bank-of-america-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Bank Of America Scopes](https://apis.io/scopes/bank-of-america/bank-of-america-scopes/)
+- [Bank of America Scopes](https://apis.io/scopes/bank-of-america/bank-of-america-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Bank Of America Plans Pricing](https://apis.io/plans/bank-of-america/bank-of-america-plans-pricing/)
+- [Bank of America Plans Pricing](https://apis.io/plans/bank-of-america/bank-of-america-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Bank Of America Rate Limits](https://apis.io/rate-limits/bank-of-america/bank-of-america-rate-limits/)
+- [Bank of America Rate Limits](https://apis.io/rate-limits/bank-of-america/bank-of-america-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Bank Of America Finops](https://apis.io/finops/bank-of-america/bank-of-america-finops/)
+- [Bank of America Finops](https://apis.io/finops/bank-of-america/bank-of-america-finops/)
 
 ## Where to find this API
 
@@ -223,12 +238,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://www.bankofamerica.com/help/overview/)
 - [Blog](https://newsroom.bankofamerica.com/)
 - [Terms of service](https://www.bankofamerica.com/online-banking/digital-banking-agreement.go)
-- [Privacy policy](https://www.bankofamerica.com/security-center/overview.go)
-- [GitHub](https://github.com/bankofamerica)
 
 ## API Evangelist rating
 
-**Kin Score 36.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.7** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -236,10 +249,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 59.0 |
 | Contract governance | 27.3 |
 | Operational transparency | 7.9 |
-| Developer ergonomics | 19.0 |
+| Developer ergonomics | 20.2 |
 | Access clarity | 28.9 |
 
-**Agent readiness 28.3** — agent-aware
+**Agent readiness 29.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -262,6 +275,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 33.1** — Banking & Open Finance
 
